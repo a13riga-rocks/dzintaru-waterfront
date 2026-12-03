@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600" width="1200" height="600">
+<title>Dzintaru 4 — схема территории по архивному плану</title>
+<rect width="1200" height="600" fill="#f6f5ef"/>
+<path d="M0 0H1200V260L1075 242 945 210 815 189 695 169 592 153 483 169 270 183 105 183 0 183Z" fill="#dcebef"/>
+<path d="M5 14q10-5 20 0t20 0 M85 14q10-5 20 0t20 0 M165 14q10-5 20 0t20 0 M245 14q10-5 20 0t20 0 M325 14q10-5 20 0t20 0 M405 14q10-5 20 0t20 0 M485 14q10-5 20 0t20 0 M565 14q10-5 20 0t20 0 M645 14q10-5 20 0t20 0 M725 14q10-5 20 0t20 0 M805 14q10-5 20 0t20 0 M885 14q10-5 20 0t20 0 M965 14q10-5 20 0t20 0 M1045 14q10-5 20 0t20 0 M1125 14q10-5 20 0t20 0 M5 42q10-5 20 0t20 0 M85 42q10-5 20 0t20 0 M165 42q10-5 20 0t20 0 M245 42q10-5 20 0t20 0 M325 42q10-5 20 0t20 0 M405 42q10-5 20 0t20 0 M485 42q10-5 20 0t20 0 M565 42q10-5 20 0t20 0 M645 42q10-5 20 0t20 0 M725 42q10-5 20 0t20 0 M805 42q10-5 20 0t20 0 M885 42q10-5 20 0t20 0 M965 42q10-5 20 0t20 0 M1045 42q10-5 20 0t20 0 M1125 42q10-5 20 0t20 0 M5 70q10-5 20 0t20 0 M85 70q10-5 20 0t20 0 M165 70q10-5 20 0t20 0 M245 70q10-5 20 0t20 0 M325 70q10-5 20 0t20 0 M405 70q10-5 20 0t20 0 M485 70q10-5 20 0t20 0 M565 70q10-5 20 0t20 0 M645 70q10-5 20 0t20 0 M725 70q10-5 20 0t20 0 M805 70q10-5 20 0t20 0 M885 70q10-5 20 0t20 0 M965 70q10-5 20 0t20 0 M1045 70q10-5 20 0t20 0 M1125 70q10-5 20 0t20 0 M5 98q10-5 20 0t20 0 M85 98q10-5 20 0t20 0 M165 98q10-5 20 0t20 0 M245 98q10-5 20 0t20 0 M325 98q10-5 20 0t20 0 M405 98q10-5 20 0t20 0 M485 98q10-5 20 0t20 0 M565 98q10-5 20 0t20 0 M645 98q10-5 20 0t20 0 M725 98q10-5 20 0t20 0 M805 98q10-5 20 0t20 0 M885 98q10-5 20 0t20 0 M965 98q10-5 20 0t20 0 M1045 98q10-5 20 0t20 0 M1125 98q10-5 20 0t20 0 M5 126q10-5 20 0t20 0 M85 126q10-5 20 0t20 0 M165 126q10-5 20 0t20 0 M245 126q10-5 20 0t20 0 M325 126q10-5 20 0t20 0 M405 126q10-5 20 0t20 0 M485 126q10-5 20 0t20 0 M565 126q10-5 20 0t20 0 M645 126q10-5 20 0t20 0 M725 126q10-5 20 0t20 0 M805 126q10-5 20 0t20 0 M885 126q10-5 20 0t20 0 M965 126q10-5 20 0t20 0 M1045 126q10-5 20 0t20 0 M1125 126q10-5 20 0t20 0 M5 154q10-5 20 0t20 0 M85 154q10-5 20 0t20 0 M165 154q10-5 20 0t20 0 M245 154q10-5 20 0t20 0 M325 154q10-5 20 0t20 0 M405 154q10-5 20 0t20 0 M485 154q10-5 20 0t20 0 M645 154q10-5 20 0t20 0 M725 154q10-5 20 0t20 0 M805 154q10-5 20 0t20 0 M885 154q10-5 20 0t20 0 M965 154q10-5 20 0t20 0 M1045 154q10-5 20 0t20 0 M1125 154q10-5 20 0t20 0 M805 182q10-5 20 0t20 0 M885 182q10-5 20 0t20 0 M965 182q10-5 20 0t20 0 M1045 182q10-5 20 0t20 0 M1125 182q10-5 20 0t20 0 M965 210q10-5 20 0t20 0 M1045 210q10-5 20 0t20 0 M1125 210q10-5 20 0t20 0 M1125 238q10-5 20 0t20 0" fill="none" stroke="#c2d9dd" stroke-width="1"/>
+<g font-family="Avenir Next,Helvetica Neue,Arial,sans-serif" fill="#123b47">
+<text x="60" y="54" font-size="13" letter-spacing="3">DZINTARU 4 / PĀVILOSTA</text>
+<text x="60" y="87" font-size="26" font-weight="500">Схема территории</text>
+<text x="1090" y="95" text-anchor="end" font-size="19" letter-spacing="5" fill="#47737f">РЕКА SAKA</text>
+</g>
+<path d="M105 183 270 183 483 169 592 153 695 169 815 189 945 210 1075 242" fill="none" stroke="#91aeb2" stroke-width="3"/>
+<path d="M105 183 109 345 114 442 1073 435 1075 242" fill="none" stroke="#c2c9c2" stroke-width="1.5" stroke-dasharray="5 5"/>
+<path d="M0 471L1200 460V516L0 527Z" fill="#e2e5e1"/>
+<path d="M0 472L1200 461M0 527L1200 516" stroke="#c9cfca" stroke-width="1"/>
+<path d="M35 501L390 498M810 494L1165 491" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="18 14"/>
+<text x="600" y="504" text-anchor="middle" font-family="Avenir Next,Helvetica Neue,Arial,sans-serif" font-size="17" letter-spacing="4" fill="#61706d">DZINTARU IELA</text>
+<!-- Secondary structures retained from the source plan; no inferred functions. -->
+<g transform="translate(90 115)" fill="#e4e5de" stroke="#bdc5bf" stroke-width="1.2">
+
+
+
+<path d="M207 294H230V314H207Z"/>
+
+
+</g>
+
+<g font-family="Avenir Next,Helvetica Neue,Arial,sans-serif" font-size="12" fill="#73817c">
+<rect x="60" y="558" width="12" height="12" rx="2" fill="#cbdcd5" stroke="#47776c"/>
+<text x="82" y="569">Здания в предложении</text>
+<rect x="300" y="558" width="12" height="12" rx="2" fill="#e4e5de" stroke="#bdc5bf"/>
+<text x="322" y="569">Прочие объекты на исходном плане</text>
+<text x="1140" y="569" text-anchor="end">Схема по архивному плану · не для обмеров</text>
+</g>
+</svg>
